@@ -36,5 +36,7 @@
       "destination": "/services/fpv-flythroughs",
       "permanent": true
     }
-  ]
+  ],
+  "buildCommand": "bash build-films.sh",
+  "outputDirectory": "film-output"
 }
